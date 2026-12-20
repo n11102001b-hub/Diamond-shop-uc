@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111214">
+  <title>DIAMOND SHOP — PUBG MOBILE UC</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="gem">◆</span> DIAMOND<span>SHOP</span></a>
+    <a class="nav-link" href="#packages">Каталог UC</a>
+    <a class="nav-link" href="#how">Как купить</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">PLAYERUNKNOWN'S BATTLEGROUNDS MOBILE</p>
+        <h1>ПОПОЛНИ СВОЙ<br><em>ЗАПАС UC</em></h1>
+        <p class="lead">Выбирай пакет UC, укажи Player ID и оформи заказ за несколько шагов.</p>
+        <a class="primary-btn" href="#packages">Выбрать UC <span>↗</span></a>
+        <p class="fineprint">Независимый магазин. Не является официальным сайтом PUBG MOBILE.</p>
+      </div>
+      <div class="hero-art" aria-label="Оранжевая графическая иллюстрация">
+        <div class="ring"></div><div class="big-diamond">◆</div><div class="art-label">UC<br>STORE</div>
+      </div>
+    </section>
+
+    <section class="section" id="packages">
+      <div class="section-heading">
+        <div><p class="eyebrow">ВЫБЕРИ СВОЙ ПАКЕТ</p><h2>ПАКЕТЫ <em>UC</em></h2></div>
+        <span class="status"><i></i> Каталог</span>
+      </div>
+      <div id="package-grid" class="package-grid"><p class="muted">Загружаем пакеты…</p></div>
+    </section>
+
+    <section class="purchase section" id="purchase">
+      <div>
+        <p class="eyebrow">БЫСТРЫЙ ЗАКАЗ</p>
+        <h2>ТВОЙ UC.<br><em>ТВОЯ ИГРА.</em></h2>
+        <p class="muted">Проверь Player ID перед оплатой. Ошибки в идентификаторе могут привести к зачислению на другой аккаунт.</p>
+      </div>
+      <form id="order-form" class="order-card">
+        <label for="player-id">PUBG MOBILE PLAYER ID</label>
+        <input id="player-id" name="playerId" inputmode="numeric" pattern="[0-9]{5,20}" minlength="5" maxlength="20" placeholder="Например: 51234567890" required>
+        <label for="package-select">ПАКЕТ UC</label>
+        <select id="package-select" name="packageId" required></select>
+        <div class="order-note"><span>Оплата</span><strong>Защищённая платёжная страница</strong></div>
+        <button class="primary-btn full" type="submit">Перейти к оплате <span>→</span></button>
+        <p id="form-message" class="form-message" role="status"></p>
+        <p class="tiny">Нажимая кнопку, вы подтверждаете правильность Player ID и согласие с условиями магазина.</p>
+      </form>
+    </section>
+
+    <section class="section steps" id="how">
+      <p class="eyebrow">3 ПРОСТЫХ ШАГА</p><h2>КАК ЭТО <em>РАБОТАЕТ</em></h2>
+      <div class="step-grid">
+        <article><b>01</b><h3>Выбери пакет</h3><p>Подбери количество UC в каталоге.</p></article>
+        <article><b>02</b><h3>Укажи Player ID</h3><p>Внимательно проверь игровой идентификатор.</p></article>
+        <article><b>03</b><h3>Оплати заказ</h3><p>После подтверждения оплаты заказ поступит в систему обработки.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="gem">◆</span> DIAMOND<span>SHOP</span></a><p>Не аффилирован с KRAFTON, Tencent или PUBG MOBILE.</p><p>© <span id="year"></span> Diamond-shop</p></footer>
+  <script src="/app.js"></script>
+</body>
+</html>
